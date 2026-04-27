@@ -25,7 +25,7 @@ class AuthController extends GetxController {
     final passwordValue = password.trim();
 
     if (phoneValue.isEmpty || passwordValue.isEmpty) {
-      AppToast.info( "Enter phone & password");
+      AppToast.info("Enter phone & password");
       return;
     }
 
